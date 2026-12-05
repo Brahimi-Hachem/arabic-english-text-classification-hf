@@ -1,0 +1,99 @@
+{
+  "test_n": 3563,
+  "label_names": [
+    "neg",
+    "pos"
+  ],
+  "transformer_minus_baseline_macro_f1": {
+    "diff": 0.00795702535128362,
+    "ci_low": 8.493522231167452e-05,
+    "ci_high": 0.015997557925071043
+  },
+  "both_wrong_n": 146,
+  "slices": {
+    "baseline": {
+      "all": {
+        "n": 3563,
+        "error_rate": 0.0755
+      },
+      "any_dialect_marker": {
+        "n": 223,
+        "error_rate": 0.0762
+      },
+      "no_dialect_marker": {
+        "n": 3340,
+        "error_rate": 0.0754
+      },
+      "contains_latin_letters": {
+        "n": 98,
+        "error_rate": 0.051
+      },
+      "short_<=30_chars": {
+        "n": 1211,
+        "error_rate": 0.0355
+      },
+      "long_>100_chars": {
+        "n": 629,
+        "error_rate": 0.1606
+      },
+      "marker_maghrebi": {
+        "n": 8,
+        "error_rate": 0.0
+      },
+      "marker_egyptian": {
+        "n": 140,
+        "error_rate": 0.1071
+      },
+      "marker_gulf": {
+        "n": 66,
+        "error_rate": 0.0303
+      },
+      "marker_levantine": {
+        "n": 16,
+        "error_rate": 0.125
+      }
+    },
+    "transformer": {
+      "all": {
+        "n": 3563,
+        "error_rate": 0.0674
+      },
+      "any_dialect_marker": {
+        "n": 223,
+        "error_rate": 0.0717
+      },
+      "no_dialect_marker": {
+        "n": 3340,
+        "error_rate": 0.0671
+      },
+      "contains_latin_letters": {
+        "n": 98,
+        "error_rate": 0.0612
+      },
+      "short_<=30_chars": {
+        "n": 1211,
+        "error_rate": 0.033
+      },
+      "long_>100_chars": {
+        "n": 629,
+        "error_rate": 0.1526
+      },
+      "marker_maghrebi": {
+        "n": 8,
+        "error_rate": 0.0
+      },
+      "marker_egyptian": {
+        "n": 140,
+        "error_rate": 0.1071
+      },
+      "marker_gulf": {
+        "n": 66,
+        "error_rate": 0.0
+      },
+      "marker_levantine": {
+        "n": 16,
+        "error_rate": 0.0625
+      }
+    }
+  }
+}

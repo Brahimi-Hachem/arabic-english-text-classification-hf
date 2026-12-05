@@ -1,0 +1,49 @@
+{
+  "model": "xlm-roberta-base",
+  "data_log": {
+    "raw_rows": 56795,
+    "after_empty_drop": 56795,
+    "texts_with_conflicting_labels": 122,
+    "after_dedup": 35629,
+    "train": 28503,
+    "val": 3563,
+    "test": 3563
+  },
+  "best_epoch": 2,
+  "val_macro_f1_per_epoch": [
+    0.9333276485475964,
+    0.9372449325742531,
+    0.9364896157692659
+  ],
+  "train_seconds": 475.3,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "peak_gpu_mem_gb": 5.61,
+  "config": {
+    "epochs": 3,
+    "lr": 2e-05,
+    "batch_size": 32,
+    "max_len": 96,
+    "seed": 42,
+    "warmup_ratio": 0.06,
+    "precision": "bf16 autocast"
+  },
+  "test": {
+    "n": 3563,
+    "accuracy": 0.9326410328374964,
+    "macro_f1": 0.9324344824970607,
+    "macro_f1_ci95": [
+      0.9243603099077115,
+      0.9407378956384135
+    ],
+    "confusion_matrix": [
+      [
+        1760,
+        69
+      ],
+      [
+        171,
+        1563
+      ]
+    ]
+  }
+}

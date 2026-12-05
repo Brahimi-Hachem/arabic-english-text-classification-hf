@@ -1,0 +1,39 @@
+[project]
+name = "arabic-english-text-classification-hf"
+version = "0.1.0"
+description = "Arabic and English sentiment: TF-IDF baseline vs a fine-tuned multilingual transformer"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "scikit-learn",
+    "matplotlib",
+    "huggingface_hub",
+]
+
+[project.optional-dependencies]
+# GPU run only (torch built for CUDA is installed separately, see README). Not used in CI.
+gpu = ["torch", "transformers"]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
