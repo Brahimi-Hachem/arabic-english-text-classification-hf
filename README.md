@@ -71,11 +71,11 @@ What this says: errors grow with length, and both models fail more on long texts
 ```powershell
 ./tasks.ps1 setup                      # venv + package with dev extras (CI-safe, no torch)
 ./tasks.ps1 test                       # ruff + pytest, no network, no GPU
-..venvScriptspython data/download.py                # downloads the corpus into data/raw/ (about 4 MB)
-..venvScriptspython -m arabic_english_nlp.run baseline
+.\.venv\Scripts\python data/download.py                # downloads the corpus into data/raw/ (about 4 MB)
+.\.venv\Scripts\python -m arabic_english_nlp.run baseline
 # GPU step: install a CUDA build of torch first (see pyproject extra `gpu`), then:
-..venvScriptspython -m arabic_english_nlp.run transformer --epochs 3
-..venvScriptspython -m arabic_english_nlp.run report
+.\.venv\Scripts\python -m arabic_english_nlp.run transformer --epochs 3
+.\.venv\Scripts\python -m arabic_english_nlp.run report
 ```
 Tested on a clean clone: not yet.
 
