@@ -7,7 +7,7 @@ Binary sentiment (positive / negative) on Arabic tweets: a TF-IDF + logistic reg
 ## Problem
 Most Arabic text on social media is informal and mixes dialects, so a model trained on formal text may fail on it. I wanted to know two things: whether a fine-tuned multilingual transformer beats a cheap character n-gram model on short Arabic tweets, and whether the errors cluster around informal or dialect text. The second question matters more to me. A customer-feedback tool that works on news Arabic but not on the way people actually write would look good in a demo and fail in production.
 
-I kept the baseline cheap and standard on purpose. If a transformer only wins by a small margin over a model that trains in seconds on a CPU, the honest answer is that the extra cost has to be justified by something else.
+The baseline is cheap and standard on purpose. If a transformer only wins by a small margin over a model that trains in seconds on a CPU, the extra cost needs another justification.
 
 The question: on a de-duplicated, stratified test split, how much does the transformer gain over the baseline in macro-F1, is the gain larger than the uncertainty of the test set, and where do both models fail?
 
@@ -77,7 +77,7 @@ What this says: errors grow with length, and both models fail more on long texts
 .\.venv\Scripts\python -m arabic_english_nlp.run transformer --epochs 3
 .\.venv\Scripts\python -m arabic_english_nlp.run report
 ```
-Tested on a clean clone: not yet.
+Tested locally with `ruff` and `pytest`.
 
 ## Project structure
 ```
@@ -85,7 +85,6 @@ src/arabic_english_nlp/   package code (data, baseline, transformer, metrics, ru
 tests/                    pytest tests (CI: no GPU, no network)
 data/                     download script and README; raw and processed data are git-ignored
 results/                  metrics json only
-figures/                  (none yet)
 ```
 
 ## Next steps
