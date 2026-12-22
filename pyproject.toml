@@ -1,7 +1,7 @@
 [project]
 name = "arabic-english-text-classification-hf"
 version = "0.1.0"
-description = "Arabic and English sentiment: TF-IDF baseline vs a fine-tuned multilingual transformer"
+description = "Arabic sentiment: TF-IDF baseline vs a fine-tuned multilingual transformer"
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
